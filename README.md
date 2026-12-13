@@ -1,12 +1,9 @@
-# poagitText (Legacy)
+# poagitText
 
 poagitText is a decently feature-rich customizable text editor designed for in-browser productivity.
 
 
-<b>This is the legacy version of poagitText.</b>
-For the updated version, check out [poagitText pro](https://github.com/ritpigdev/poagittext-pro).  
+<b>poagitText is no longer supported.</b>
+If you need a notebook program, check out my other project called [poagNote](https://github.com/ritpigdev/poagNote).  
   
-If you wish to use poagitText Legacy, please keep in mind that updates can cease at any time.
-
-# Update schedule
-poagitText Landrace in legacy support will maintain a 3 day update schedule to maintain support with poagitSync & keep it secure.
+If you wish to use poagitText, please keep in mind that it is no longer receiving updates and is susceptible to security vulnerabilities and feature-lock.
